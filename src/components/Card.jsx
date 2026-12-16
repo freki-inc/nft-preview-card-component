@@ -1,8 +1,8 @@
-import equilibrium from "D:/dev/FM/nft-preview-card-component/src/assets/images/image-equilibrium.jpg";
-import avatar from "D:/dev/FM/nft-preview-card-component/src/assets/images/image-avatar.png";
-import view from "D:/dev/FM/nft-preview-card-component/src/assets/images/icon-view.svg";
-import ethereum from "D:/dev/FM/nft-preview-card-component/src/assets/images/icon-ethereum.svg";
-import clock from "D:/dev/FM/nft-preview-card-component/src/assets/images/icon-clock.svg";
+import equilibrium from "../assets/images/image-equilibrium.jpg";
+import avatar from "../assets/images/image-avatar.png";
+import view from "../assets/images/icon-view.svg";
+import ethereum from "../assets/images/icon-ethereum.svg";
+import clock from "../assets/images/icon-clock.svg";
 
 export const Card = () => {
 
